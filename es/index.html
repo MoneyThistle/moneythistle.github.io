@@ -1,0 +1,129 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>MoneyThistle: una app de dinero un poco mejor</title>
+<meta name="description" content="MoneyThistle es un gestor de finanzas personales gratuito y de código abierto que funciona en tu navegador, en tu propia computadora o servidor. Cuentas, facturas y depósitos, presupuestos, previsiones y copias de seguridad a Nextcloud. Sin conexión bancaria.">
+<link rel="icon" href="../favicon.png">
+<link rel="stylesheet" href="../style.css">
+<link rel="alternate" hreflang="en" href="https://money.thistle.casa/">
+<link rel="alternate" hreflang="fr" href="https://money.thistle.casa/fr/">
+<link rel="alternate" hreflang="es" href="https://money.thistle.casa/es/">
+<link rel="alternate" hreflang="pt" href="https://money.thistle.casa/pt/">
+<link rel="alternate" hreflang="x-default" href="https://money.thistle.casa/">
+<script>(function(){try{if(!localStorage.getItem('mt-lang')){localStorage.setItem('mt-lang','es');}}catch(e){}})();</script>
+</head>
+<body>
+<div class="wrap">
+<header>
+  <div><img class="wordmark" src="../assets/wordmark.png" alt="MoneyThistle"></div>
+  <nav class="langpick" aria-label="Idioma"><a href="../" hreflang="en" lang="en" data-lang="en">English</a> &middot; <a href="../fr/" hreflang="fr" lang="fr" data-lang="fr">Français</a> &middot; <span class="current" aria-current="true">Español</span> &middot; <a href="../pt/" hreflang="pt" lang="pt" data-lang="pt">Português</a></nav>
+  <a class="btn" href="https://github.com/MoneyThistle/MoneyThistle">Obtenerlo en GitHub</a>
+  <a class="btn secondary" href="https://github.com/MoneyThistle/MoneyThistle#install">Instrucciones de instalación</a>
+    <a class="btn secondary" href="https://buymeacoffee.com/ItsMNLOP">Buy me a coffee</a>
+</header>
+
+<video class="intro-video" controls preload="metadata" poster="../assets/es/home.png" src="../assets/moneythistle-intro-es.mp4">Tu navegador no admite el video incrustado. Puedes <a href="../assets/moneythistle-intro-es.mp4">descargar el video de presentación</a> en su lugar.</video>
+
+<img class="hero zoomable" src="../assets/es/home.png" alt="Pantalla de inicio de MoneyThistle con datos de ejemplo inventados" title="Haz clic para verla más grande">
+
+<section>
+<h2>Qué es</h2>
+<p>Un gestor de finanzas personales sencillo que se abre en tu navegador. Funciona como programa en Windows, como contenedor en Docker o Unraid, y en macOS o Linux con Python. Cuentas y registros, Facturas y depósitos, nóminas con sus comprobantes, presupuestos, informes y un informe de impuestos de fin de año, recibos, y copias de seguridad automáticas a una carpeta y a Nextcloud (o cualquier servidor WebDAV).</p>
+<p>Sin conexión bancaria. Tú escribes las transacciones, o importas los archivos que tu banco te permite descargar. En inglés, francés, español y portugués.</p>
+<p>Está hecho para el dinero del hogar, compartido entre las personas de la casa, y como máximo para una empresa individual muy sencilla mantenida en su propio entorno. No es contabilidad empresarial: nada de facturas comerciales, cuentas por cobrar o por pagar, impuesto sobre las ventas, nómina o contabilidad de doble partida.</p>
+</section>
+
+<section>
+<h2>La función para la que fue creado</h2>
+<p>La mayoría de los programas de finanzas prevén una factura variable con un monto fijo que tú adivinas, o con el monto del mes pasado. MoneyThistle puede basar una transacción programada en su propio historial: el monto esperado es el promedio de hasta los últimos N montos registrados, 12 por defecto. Ese monto promedio es el que usa la previsión, día a día, así que la imagen de tu saldo futuro refleja lo que una factura suele costar de verdad.</p>
+<p>Esa combinación viene de Microsoft Money, abandonado hace años. No ha aparecido en los demás programas de finanzas gratuitos y de código abierto que revisamos.</p>
+</section>
+
+<section>
+<h2>Úsalo como te convenga</h2>
+<div class="grid">
+  <div class="card"><h3>En una sola computadora</h3><p>Instálalo localmente y ábrelo solo en esa máquina, en <code>localhost</code>. Nada sale de la computadora.</p></div>
+  <div class="card"><h3>En tu red doméstica</h3><p>Ejecútalo en una máquina y accede desde las demás en tu red local, con cada persona iniciando sesión con su propio nombre y contraseña.</p></div>
+  <div class="card"><h3>En un servidor, vía Tailscale</h3><p>Ejecútalo en un servidor encendido todo el tiempo, en Unraid o Docker, y accede desde cualquier lugar a través de una VPN privada como Tailscale.</p></div>
+</div>
+<div class="notice"><strong>Mantenlo fuera del internet público.</strong> Nunca expongas MoneyThistle con reenvío de puertos ni con un proxy inverso público. Úsalo en tu red doméstica o a través de una VPN privada. Tiene inicio de sesión, pero no está hecho ni probado para resistir ataques desde internet.</div>
+</section>
+
+<section>
+<h2>Capturas de pantalla</h2>
+<p style="color:var(--muted)">Haz clic en cualquier captura para verla más grande.</p>
+<div class="shots">
+  <figure><img class="zoomable" src="../assets/es/register.png" alt="El registro de una cuenta en MoneyThistle" title="Haz clic para verla más grande"><figcaption>El registro de una cuenta</figcaption></figure>
+  <figure><img class="zoomable" src="../assets/es/bills.png" alt="Facturas y depósitos en MoneyThistle" title="Haz clic para verla más grande"><figcaption>Facturas y depósitos</figcaption></figure>
+  <figure><img class="zoomable" src="../assets/es/budget.png" alt="El presupuesto en MoneyThistle" title="Haz clic para verla más grande"><figcaption>El presupuesto</figcaption></figure>
+  <figure><img class="zoomable" src="../assets/es/home-dark.png" alt="Pantalla de inicio de MoneyThistle en el tema oscuro" title="Haz clic para verla más grande"><figcaption>Inicio, en el tema oscuro</figcaption></figure>
+</div>
+<p style="color:var(--muted)">Datos de ejemplo inventados en cada captura. Una instalación nueva ofrece "Probar con datos de ejemplo", y "Empezar de cero" los borra cuando estés listo.</p>
+</section>
+
+<section>
+<h2>Mudarse desde otro programa</h2>
+<p>MoneyThistle lee exportaciones QIF de Microsoft Money, Quicken, Moneydance, KMyMoney, HomeBank, Money Manager Ex y Banktivity, y exportaciones CSV de YNAB, GnuCash, Actual Budget, Mint y Firefly III, o cualquier CSV con una columna Account. Primero ves una vista previa, y eliges para cada cuenta si se convierte en una cuenta nueva, entra en una existente, o se queda fuera.</p>
+</section>
+
+<section>
+<h2>Copias de seguridad</h2>
+<p>Las copias de seguridad automáticas van a una carpeta local y, si lo configuras, a Nextcloud u otro servidor WebDAV. Las copias guardan todo, todos los entornos e inicios de sesión, en un solo archivo, y cualquier copia puede restaurarse desde la página Copias de seguridad. Eso incluye empezar de nuevo en una computadora o servidor nuevo solo a partir de una copia.</p>
+</section>
+
+<section>
+<h2>Recordatorios y notificaciones</h2>
+<p>MoneyThistle puede enviarte un resumen por correo cada mañana: lo que vence, lo que viene, y lo que necesita de ti. También puede enviar alertas a tu teléfono a través de Pushover, ntfy o Gotify. En un hogar, el administrador puede compartir su Pushover una vez, y cada persona elige luego solo su propio dispositivo y las alertas que quiere. Los pagos y depósitos automáticos quedan fuera del resumen a menos que los pidas, y no se envía nada a ningún lado hasta que lo configures.</p>
+</section>
+
+<section>
+<h2>Cómo se hizo, honestamente</h2>
+<p>MoneyThistle es "vibe coded". Casi todo su código, sus pantallas, su ayuda y sus pruebas fueron escritos por una IA (Claude, de Anthropic) a partir de pedidos en lenguaje sencillo. Su mantenedor humano decidió qué debe hacer, usó y probó cada función, y no ha revisado el código línea por línea. Tiene pruebas automatizadas y el uso diario detrás, pero ninguna revisión profesional de código ni auditoría de seguridad. Mantén copias de seguridad, mantenlo fuera del internet público, y las revisiones y correcciones son bienvenidas.</p>
+</section>
+
+<section>
+<h2>Gratis y de código abierto</h2>
+<p>MoneyThistle es gratis y de código abierto, bajo la GNU AGPL-3.0. Úsalo, modifícalo y compártelo. Si ofreces una versión modificada a otras personas, incluso como un sitio alojado, comparte también tus cambios. El nombre, el logotipo y la marca MoneyThistle identifican este proyecto, así que una versión modificada que compartas debería tener su propio nombre y aspecto. Decir que está "basada en MoneyThistle" es bienvenido.</p>
+  <p>Si MoneyThistle te ayuda, puedes <a href="https://buymeacoffee.com/ItsMNLOP">invitarme a un café</a>. Que conste: yo tomo té. Buy Me a Coffee es solo el nombre del servicio, y aun así ayuda.</p>
+</section>
+
+<section>
+<h2>Política de firma de código</h2>
+<p>Las versiones de MoneyThistle aún no tienen firma de código. El proyecto solicitó a la <a href="https://signpath.io">SignPath Foundation</a>, que firma proyectos de código abierto sin costo. La solicitud fue rechazada por ahora, porque el proyecto es nuevo y aún pequeño, y se hará de nuevo a medida que crezca. Hasta que exista la firma, Windows avisará que el instalador viene de un editor desconocido: elige Más información, luego Ejecutar de todas formas, y si quieres tener cuidado, compara primero la descarga con el archivo .sha256 en la página de la versión.</p>
+<p>MoneyThistle tiene un solo mantenedor, Michael Niculitcheff-Lautner, que actúa como autor, revisor y aprobador de cada versión. Las versiones se construyen desde el código fuente público con GitHub Actions.</p>
+<p>Privacidad: MoneyThistle guarda tus datos financieros en tu propia computadora o servidor. No envía tus datos al desarrollador ni a ningún tercero, y no transfiere información a otros sistemas en red a menos que lo pidas específicamente, por ejemplo activando las copias de seguridad a un servidor Nextcloud o WebDAV que configuraste, o las notificaciones a través de un servicio que configuraste.</p>
+</section>
+
+<footer>
+  <p><a href="https://github.com/MoneyThistle/MoneyThistle">MoneyThistle en GitHub</a> &middot; <a href="https://wp.thistle.casa">WPThistle</a> &middot; <a href="https://buymeacoffee.com/ItsMNLOP">Buy me a coffee</a></p>
+  <p>MoneyThistle: una app de dinero un poco mejor. Gratis y de código abierto, bajo la AGPL-3.0.</p>
+</footer>
+</div>
+<div class="lightbox" id="lightbox" hidden>
+  <figure>
+    <img id="lightbox-img" src="" alt="">
+    <figcaption id="lightbox-cap"></figcaption>
+  </figure>
+  <p class="lightbox-hint">Haz clic en cualquier lugar o pulsa Esc para cerrar</p>
+</div>
+<script>
+(function(){
+  var box=document.getElementById('lightbox'),
+      img=document.getElementById('lightbox-img'),
+      cap=document.getElementById('lightbox-cap');
+  function open(src,alt){img.src=src;img.alt=alt;cap.textContent=alt;box.hidden=false;document.body.style.overflow='hidden';}
+  function close(){box.hidden=true;img.src='';document.body.style.overflow='';}
+  document.querySelectorAll('img.zoomable').forEach(function(el){
+    el.addEventListener('click',function(){open(el.src,el.alt);});
+  });
+  box.addEventListener('click',close);
+  document.addEventListener('keydown',function(e){if(e.key==='Escape'&&!box.hidden)close();});
+  document.querySelectorAll('.langpick a[data-lang]').forEach(function(a){
+    a.addEventListener('click',function(){try{localStorage.setItem('mt-lang',a.getAttribute('data-lang'));}catch(e){}});
+  });
+})();
+</script>
+</body>
+</html>
