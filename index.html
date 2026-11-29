@@ -70,6 +70,11 @@
 </section>
 
 <section>
+<h2>Reminders and notifications</h2>
+<p>MoneyThistle can email you a summary each morning: what is due, what is coming up, and what needs you. It can also send alerts to your phone through Pushover, ntfy or Gotify. In a household, the administrator can share their Pushover once, and each person then picks only their own device and the alerts they want. Automatic payments and deposits stay out of the summary unless you ask for them, and nothing is sent anywhere until you set it up.</p>
+</section>
+
+<section>
 <h2>How it was made, honestly</h2>
 <p>MoneyThistle is "vibe coded". Nearly all of its code, screens, help and tests were written by an AI (Anthropic's Claude) from plain-language requests. Its human maintainer decided what it should do, used and tested every feature, and has not reviewed the code line by line. It has automated tests and everyday use behind it, but no professional code review or security audit. Keep backups, keep it off the public internet, and reviews and fixes are welcome.</p>
 </section>
@@ -82,9 +87,9 @@
   
 <section>
 <h2>Code signing policy</h2>
-<p>Free code signing provided by <a href="https://signpath.io">SignPath.io</a>, certificate by SignPath Foundation.</p>
+<p>MoneyThistle releases are not code-signed yet. The project applied to the <a href="https://signpath.io">SignPath Foundation</a>, which signs open-source projects for free. The application was declined for now, because the project is new and still small, and it will be made again as the project grows. Until signing is in place, Windows will warn that the setup comes from an unknown publisher: choose More info, then Run anyway, and if you want to be careful, compare the download with the .sha256 file on the release page first.</p>
 <p>MoneyThistle has one maintainer, Michael Niculitcheff-Lautner, who acts as author, reviewer and approver for every release. Releases are built from the public source code by GitHub Actions.</p>
-<p>Privacy: MoneyThistle keeps your financial data on your own computer or server. It does not send your data to the developer or to any third party, and it does not transfer information to other networked systems unless you specifically request it, for example by turning on backups to a Nextcloud or WebDAV server you configured.</p>
+<p>Privacy: MoneyThistle keeps your financial data on your own computer or server. It does not send your data to the developer or to any third party, and it does not transfer information to other networked systems unless you specifically request it, for example by turning on backups to a Nextcloud or WebDAV server you configured, or notifications through a service you set up.</p>
 </section>
 
 <footer>
