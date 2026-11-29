@@ -7,20 +7,22 @@
 <meta name="description" content="MoneyThistle is a free, open source personal money manager that runs in your browser, on your own computer or server. Accounts, bills, budgets, forecasts and backups to Nextcloud. No bank connection.">
 <link rel="icon" href="favicon.png">
 <link rel="stylesheet" href="style.css">
+<link rel="alternate" hreflang="en" href="https://money.thistle.casa/">
+<link rel="alternate" hreflang="pt" href="https://money.thistle.casa/pt/">
+<link rel="alternate" hreflang="x-default" href="https://money.thistle.casa/">
+<script>(function(){try{var langs=['pt'];var t=localStorage.getItem('mt-lang');if(!t){var ns=navigator.languages||[navigator.language||'en'];for(var i=0;i<ns.length;i++){var c=String(ns[i]).slice(0,2).toLowerCase();if(langs.indexOf(c)>=0){t=c;break;}}}if(t&&langs.indexOf(t)>=0){location.replace(t+'/');}}catch(e){}})();</script>
 </head>
 <body>
 <div class="wrap">
 <header>
   <div><img class="wordmark" src="assets/wordmark.png" alt="MoneyThistle"></div>
+  <nav class="langpick" aria-label="Language"><span class="current" aria-current="true">English</span> &middot; <a href="pt/" hreflang="pt" lang="pt" data-lang="pt">Português</a></nav>
   <a class="btn" href="https://github.com/MoneyThistle/MoneyThistle">Get it on GitHub</a>
   <a class="btn secondary" href="https://github.com/MoneyThistle/MoneyThistle#install">Install instructions</a>
     <a class="btn secondary" href="https://buymeacoffee.com/ItsMNLOP">Buy me a coffee</a>
 </header>
 
 <video class="intro-video" controls preload="metadata" poster="assets/home.png" src="assets/moneythistle-intro.mp4">Your browser does not support embedded video. You can <a href="assets/moneythistle-intro.mp4">download the intro video</a> instead.</video>
-
-<p style="color:var(--muted)">Também em português: a mesma apresentação, com o aplicativo em português.</p>
-<video class="intro-video" controls preload="metadata" poster="assets/home.png" src="assets/moneythistle-intro-pt.mp4">Your browser does not support embedded video. You can <a href="assets/moneythistle-intro-pt.mp4">download the Portuguese intro video</a> instead.</video>
 
 <img class="hero zoomable" src="assets/home.png" alt="MoneyThistle home screen with made-up sample data" title="Click to see it larger">
 
@@ -116,6 +118,9 @@
   });
   box.addEventListener('click',close);
   document.addEventListener('keydown',function(e){if(e.key==='Escape'&&!box.hidden)close();});
+  document.querySelectorAll('.langpick a[data-lang]').forEach(function(a){
+    a.addEventListener('click',function(){try{localStorage.setItem('mt-lang',a.getAttribute('data-lang'));}catch(e){}});
+  });
 })();
 </script>
 </body>
